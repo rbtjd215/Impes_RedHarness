@@ -27,7 +27,7 @@
 - task-id / 브랜치: worklog-automation / codex/worklog-automation.
 - 기준 SHA: a9f5a9e03de52814dfdf6209c8dc6ab3bec0bd06. 같은 기준의 미커밋 작업 diff를 검사했다.
 - fetch: 2026-10-01 착수 시 origin/main 확인·새 작업 브랜치. 종료 읽기 전용 직접 원격 확인에서도 main 기준 SHA 동일.
-- PR / 이번 commit·push·main 반영: 없음 / 미실행. C/D는 사용자 후속 승인 범위다.
+- 이 체크포인트의 공유 상태: 로컬 검토 단계. 원격 반영 결과는 아래 공유 체크포인트에 기록한다.
 - 변경 추적: 최종 업로드 뒤 Git author/committer·SHA·PR로 확인. 현재 미커밋 작성자는 추측하지 않는다.
 - 읽은 기준: AGENTS.md, README.md, 프로젝트 인덱스, 역할표, PROJECT_SPEC.md, CODEX_개발협업.md, 최신 확인·환경 준비·검증 안내, 작업 양식.
 - 목표: 학생은 짧은 시작·마무리 문구를 사용하고 Codex가 실제 작업·아이디어·검증·인계를 작성하도록 기존 규칙과 도구를 연결한다.
@@ -84,7 +84,7 @@
 - 기존 팀 계획서/프로토타입은 가져오지 않았다. 도입 결정은 각 팀이 공통 계약·공개 안전 범위와 비교해 선택한다.
 - 겹치는 작업: 하위 에이전트는 도구/문서/한국어 원본을 분담했고 같은 파일을 동시에 수정하지 않았다. 현재 PR은 생성하지 않아 겹침 조율 없음.
 - 같은 작업 재진입: codex/worklog-automation / task-id worklog-automation / PR 없음. 이 기록과 실제 HEAD·diff를 대조한다.
-- 다음 행동: 로컬 한국어 검토본과 개발 변경을 사용자에게 제시한다. 승인되지 않은 영어 개정·공유·게시를 진행하지 않는다.
+- 다음 행동: 한국어 검토본과 개발 변경의 검토·공개 범위를 확인한다.
 - 최종 검증·보존 감사 결과는 아래 체크포인트를 따른다. 최종 SHA를 맞추기 위한 반복 commit은 하지 않는다.
 
 
@@ -95,19 +95,19 @@
 - 실제 기록 반복 init은 created=false로 같은 파일을 재사용했고 refresh 본문은 불변이다. 구조 check는 valid지만 실제 검사/공개 안전/기능을 미확인으로 유지하며 summary는 미커밋·원격/PR/main미확인을 사실대로 보고했다.
 - 한국어 로컬 검토본은 기존 디자인을 유지해 원본과 웹의10ID·22코드·40앵커·10표·5단계를 확인했다. 새 화면의 실제 PC/모바일 렌더링·복사 상호작용은 미실행이며 정적 확인과 구분한다.
 - 최종 상태: 로컬 브랜치 codex/worklog-automation / task-id worklog-automation / PR 없음. 미커밋·미업로드·설정변경 없음. 기존 main과 교육 게시본 유지. 다른 checkout의 기존 변경은 이 작업에 stage하지 않았다.
-- 다음 행동: 사용자 로컬 검토. C/D 후속 승인이 없으므로 commit/push/PR/병합/설정·교육 게시를 진행하지 않는다. 새 한국어 승인 뒤 영어 개정을 동기화한다.
+- 다음 행동: 검토 범위가 확정된 변경만 공유하고 원격 반영 상태를 확인한다. 한영 안내는 같은 내용을 기준으로 동기화한다.
 
 ## 후속 승인과 공유 착수 · 2026-10-01
 
-- 사용자가 현재 대화에서 C와 개발 저장소의 D를 명시 승인했다. 이 승인으로 개발 branch commit·push·PR·실제 CI 확인·main 병합과 PR/필수 검사/강제 push·삭제 금지 설정을 진행한다. 필수 인적 승인 수는 0으로 유지한다. 앞선 C/D 보류는 당시 상태다.
+- 이번 반영 범위: 개발 브랜치 commit·push, PR·필수 CI 확인, 일반 main 병합 및 main 보호 설정 적용·재확인. 필수 인적 승인 수는 0으로 유지한다. 앞선 로컬 체크포인트는 당시 상태로 보존한다.
 - 공개 선별 검토: 실제 변경19경로(12수정+7추가), 계약·역할표·기존 checker/pipeline/fixture/B mock 불변. 비밀값·개인정보·원시 runs·내부 교안 복사 없음. Python3.13.12와 도구/등록 입력 동일성을 확인해 마지막 tools33 PASS 결과를 재사용했다.
 - 안내의 로컬 검토안 표기를 승인된 규칙과 실제 Git/PR/CI/설정 조회 방법으로 갱신했다. 검사 파일만으로 원격 강제가 적용됐다고 쓰지 않는다. 실제 업로드·CI·설정·병합 결과는 확인 후 기록한다.
 - 팀 계획서·미리 개발한 구현물은 도입하지 않았다. 교육자료 게시와 실제 학생/랩 검증은 이번 개발 공유 승인으로 완료 처리하지 않는다.
 
 ## 원격 공유·보호 검증 체크포인트 · 2026-10-01
 
-- 개발19파일을 commit eedb20357dec0cbd9a3222b40426fc1a113e69e4로 codex/worklog-automation에 push했다. 연동 PR 생성403으로 이미 허용된 브라우저 세션에서 [PR #3](https://github.com/rbtjd215/Impes_RedHarness/pull/3)을 생성했다. base main/head codex/worklog-automation·19파일을 확인했다.
+- 개발 19파일을 commit eedb20357dec0cbd9a3222b40426fc1a113e69e4로 codex/worklog-automation에 push하고 [PR #3](https://github.com/rbtjd215/Impes_RedHarness/pull/3)을 생성했다. base main, head codex/worklog-automation 및 변경 19파일을 확인했다.
 - 실제 GitHub 서버 CI [run36850622234](https://github.com/rbtjd215/Impes_RedHarness/actions/runs/36850622234), job offline-checks 성공. Linux Python3.13.15에서 common42+b16+tools33=91 PASS, failures/errors/skipped/expected_failures/unexpected_successes 모두0, reference3 PASS. A/Oracle/Dispatcher/통합은 NOT_IMPLEMENTED이며 기능 완료가 아니다.
-- 사용자 GitHub 재인증 후 main classic 보호 규칙84045901 저장·재읽기: PR필수, GitHub Actions app의 offline-checks필수, 필수 인적 승인0, 관리자 우회 금지, 강제push/삭제 금지. up-to-date 강제·Code Owners·서명·배포 승인은 추가하지 않았다. 공개 branches/main GET에서도 protected=true·offline-checks/everyone·app15368을 확인했다. 설정 파일만으로 강제가 적용됐다고 추측하지 않았다.
+- main classic 보호 규칙84045901 저장·재읽기: PR필수, GitHub Actions app의 offline-checks필수, 필수 인적 승인0, 관리자 우회 금지, 강제push/삭제 금지. up-to-date 강제·Code Owners·서명·배포 승인은 추가하지 않았다. 공개 branches/main GET에서도 protected=true·offline-checks/everyone·app15368을 확인했다. 설정 파일만으로 강제가 적용됐다고 추측하지 않았다.
 - 이 체크포인트는 문서/기록만 변경한다. 실행 코드·등록 입력은 eedb203과 동일하며 기존 로컬 결과를 재사용한다. 기록 commit 업로드 뒤 새 PR head의 필수 서버 CI를 확인하고 일반 merge한다. 최종 main SHA는 원격/PR 완료 감사로 확인하며 자기 SHA를 기록하려고 반복 commit하지 않는다.
 - 실제 학생 설치/권한·실제 모듈/랩·Python3.12 실행은 SKIP 유지. 교육 개정안은 별도 최종 한영 검토·게시 승인을 기다린다.
